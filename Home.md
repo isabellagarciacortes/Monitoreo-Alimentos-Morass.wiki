@@ -37,6 +37,9 @@ Esta problemática es relevante porque gran parte de los alimentos que hoy termi
 
 ## Resultado final
 
-
+![alt](https:/)/github.com/isabellagarciacortes/Monitoreo-Alimentos-Morass/blob/main/ESP32%20MONTAJE%201.jpeg)
+![alt](https://github.com/isabellagarciacortes/Monitoreo-Alimentos-Morass/blob/main/ESP32%20MONTAJE%201.jpeg)
 
 ## Video Exposicion
+
+https://youtube.com/shorts/MNaRAmJ879M?si=x4iypW0eQ_ssFSaN
