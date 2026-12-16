@@ -33,10 +33,10 @@ Esta problemática es relevante porque gran parte de los alimentos que hoy termi
 
 ## Póster
 
-[📄 Ver el póster (PDF)](https://github.com/USUARIO/REPOSITORIO/blob/main/poster.pdf)
+[text](https://github.com/isabellagarciacortes/Monitoreo-Alimentos-Morass/blob/main/Poster_mora_Ingenia_Futuro_compressed.pdf)
 
 ## Resultado final
 
-![Imagen del resultado final](https://raw.githubusercontent.com/USUARIO/REPOSITORIO/main/resultado-final.png)
+
 
 ## Video Exposicion
