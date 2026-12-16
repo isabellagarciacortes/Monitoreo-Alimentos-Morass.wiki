@@ -76,31 +76,33 @@ Semana | Fechas | Actividades principales | Entregable o hito
 
 </div><!--EndFragment-->
 </body>
-</html>🗺️ Roadmap y cronograma
-
-📊 [Ver el cronograma en Google Sheets](https://docs.google.com/spreadsheets/d/1cBMKVfLeRPhTLH2Rrl1lfuZZ0ELsk75-AIxuP_Qi6tc/edit?usp=sharing)
-
-01/11
-08/11
-15/11
-22/11
-29/11
-Planeación e investigación
-Diseño, compras y metodología
-Circuito, código e integración
-Pruebas de laboratorio
-Transporte, choque y energía
-Resultados e informe final
-Investigación
-Diseño
-Construcción
-Validación
-Cierre
-Roadmap del prototipo (2026)
-Semana	Fechas	Actividades principales	Entregable o hito
-1	26–30 oct	Variables del sistema, análisis de la mora, visita a Corabastos, componentes y costos	Planeación teórica
-2	2–6 nov	Modelado de la caja, diseño de interfaz, compra de materiales	Metodología del prototipo
-3	9–13 nov	Esquemático (KiCad/Fritzing), breadboard, programación, montaje	Primera integración
-4	16–20 nov	Pruebas con mora, compresión en reposo, calibración de sensores y alertas	Sistema calibrado
-5	23–27 nov	Simulación de transporte e impactos, deep sleep	Validación mecánica y energética
-6	30 nov–4 dic	Análisis de resultados, ajustes finales, matriz de costos	Informe técnico y exposición
+## 🗺️ Roadmap y cronograma
+ 
+📊 **[Ver el cronograma en Google Sheets](https://docs.google.com/spreadsheets/d/1cBMKVfLeRPhTLH2Rrl1lfuZZ0ELsk75-AIxuP_Qi6tc/edit?usp=sharing)**
+ 
+```mermaid
+gantt
+    title Roadmap del prototipo (2026)
+    dateFormat YYYY-MM-DD
+    axisFormat %d/%m
+    section Investigación
+    Planeación e investigación       :2026-10-26, 2026-10-31
+    section Diseño
+    Diseño, compras y metodología    :2026-11-02, 2026-11-07
+    section Construcción
+    Circuito, código e integración   :2026-11-09, 2026-11-14
+    section Validación
+    Pruebas de laboratorio           :2026-11-16, 2026-11-21
+    Transporte, choque y energía     :2026-11-23, 2026-11-28
+    section Cierre
+    Resultados e informe final       :2026-11-30, 2026-12-05
+```
+ 
+| Semana | Fechas | Actividades principales | Entregable o hito |
+|---|---|---|---|
+| 1 | 26–30 oct | Variables del sistema, análisis de la mora, visita a Corabastos, componentes y costos | Planeación teórica |
+| 2 | 2–6 nov | Modelado de la caja, diseño de interfaz, compra de materiales | Metodología del prototipo |
+| 3 | 9–13 nov | Esquemático (KiCad/Fritzing), breadboard, programación, montaje | Primera integración |
+| 4 | 16–20 nov | Pruebas con mora, compresión en reposo, calibración de sensores y alertas | Sistema calibrado |
+| 5 | 23–27 nov | Simulación de transporte e impactos, *deep sleep* | Validación mecánica y energética |
+| 6 | 30 nov–4 dic | Análisis de resultados, ajustes finales, matriz de costos | Informe técnico y exposición |
