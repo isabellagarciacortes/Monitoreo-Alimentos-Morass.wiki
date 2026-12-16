@@ -10,6 +10,7 @@
 - Daniel Alfonso Pineda Rios
 - Isabella Garcia Cortes
 - Samuel Esteban Villamil Zuñiga
+- Steven Carvajal
 
 **Profesor:** Johnny German Cubides Castro
 
