@@ -17,3 +17,6 @@
 ![alt](https://github.com/isabellagarciacortes/Monitoreo-Alimentos-Morass/blob/main/PCB%20Componentes.jpeg)
 
 # Imagen PCB MONTADA
+
+![alt](https:/)/github.com/isabellagarciacortes/Monitoreo-Alimentos-Morass/blob/main/ESP32%20MONTAJE%201.jpeg)
+![alt](https://github.com/isabellagarciacortes/Monitoreo-Alimentos-Morass/blob/main/ESP32%20MONTAJE%201.jpeg)
