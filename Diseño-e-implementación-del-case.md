@@ -1,0 +1,11 @@
+![alt](https://github.com/isabellagarciacortes/Monitoreo-Alimentos-Morass/blob/main/WhatsApp%20Image%202026-12-16%20at%209.20.45%20AM%20(1).jpeg)
+![alt](https://github.com/isabellagarciacortes/Monitoreo-Alimentos-Morass/blob/main/WhatsApp%20Image%202026-12-16%20at%209.20.45%20AM.jpeg)
+![alt](https://github.com/isabellagarciacortes/Monitoreo-Alimentos-Morass/blob/main/WhatsApp%20Video%202026-12-16%20at%209.20.45%20AM.mp4)
+![alt](https://github.com/isabellagarciacortes/Monitoreo-Alimentos-Morass/blob/main/caja.jpeg)
+![alt](https://github.com/isabellagarciacortes/Monitoreo-Alimentos-Morass/blob/main/dise%C3%B1o%201.jpeg)
+![alt](https://github.com/isabellagarciacortes/Monitoreo-Alimentos-Morass/blob/main/dise%C3%B1o%202.jpeg)
+![alt](https://github.com/isabellagarciacortes/Monitoreo-Alimentos-Morass/blob/main/funcionamiento%20minibomba.mp4)
+![alt](https://github.com/isabellagarciacortes/Monitoreo-Alimentos-Morass/blob/main/mini%20bomba%20con%20sensor.jpeg)
+![alt](https://github.com/isabellagarciacortes/Monitoreo-Alimentos-Morass/blob/main/mini%20bomba.jpeg)
+![alt](https://github.com/isabellagarciacortes/Monitoreo-Alimentos-Morass/blob/main/placa%20universal.jpeg)
+
