@@ -62,8 +62,6 @@ Jugos acumulados | Se esparcen entre los frutos | Fermentación y contaminación
 
 <p dir="ltr">📊 <strong><a href="https://docs.google.com/spreadsheets/d/1cBMKVfLeRPhTLH2Rrl1lfuZZ0ELsk75-AIxuP_Qi6tc/edit?usp=sharing">Ver el cronograma en Google Sheets</a></strong></p>
 
-<div dir="ltr"><div dir="ltr">01/11<br>08/11<br>15/11<br>22/11<br>29/11<br>Planeación e investigación<br>Diseño, compras y metodología<br>Circuito, código e integración<br>Pruebas de laboratorio<br>Transporte, choque y energía<br>Resultados e informe final<br>Investigación<br>Diseño<br>Construcción<br>Validación<br>Cierre<br>Roadmap del prototipo (2026)</div></div>
-
 <div dir="ltr">
 Semana | Fechas | Actividades principales | Entregable o hito
 -- | -- | -- | --
@@ -75,17 +73,3 @@ Semana | Fechas | Actividades principales | Entregable o hito
 6 | 30 nov–4 dic | Análisis de resultados, ajustes finales, matriz de costos | Informe técnico y exposición
 
 </div><!--EndFragment-->
-</body>
-## 🗺️ Roadmap y cronograma
- 
-📊 **[Ver el cronograma en Google Sheets](https://docs.google.com/spreadsheets/d/1cBMKVfLeRPhTLH2Rrl1lfuZZ0ELsk75-AIxuP_Qi6tc/edit?usp=sharing)**
-
- 
-| Semana | Fechas | Actividades principales | Entregable o hito |
-|---|---|---|---|
-| 1 | 26–30 oct | Variables del sistema, análisis de la mora, visita a Corabastos, componentes y costos | Planeación teórica |
-| 2 | 2–6 nov | Modelado de la caja, diseño de interfaz, compra de materiales | Metodología del prototipo |
-| 3 | 9–13 nov | Esquemático (KiCad/Fritzing), breadboard, programación, montaje | Primera integración |
-| 4 | 16–20 nov | Pruebas con mora, compresión en reposo, calibración de sensores y alertas | Sistema calibrado |
-| 5 | 23–27 nov | Simulación de transporte e impactos, *deep sleep* | Validación mecánica y energética |
-| 6 | 30 nov–4 dic | Análisis de resultados, ajustes finales, matriz de costos | Informe técnico y exposición |
